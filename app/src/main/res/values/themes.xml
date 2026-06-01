@@ -1,0 +1,41 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.VetDual" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/vet_primary</item>
+        <item name="colorPrimaryVariant">@color/vet_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/vet_secondary</item>
+        <item name="colorSecondaryVariant">@color/vet_primary_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <item name="android:statusBarColor">@color/vet_primary_dark</item>
+        <item name="android:navigationBarColor">@color/vet_primary_dark</item>
+
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <item name="materialButtonStyle">@style/Widget.VetDual.Button</item>
+    </style>
+
+    <style name="Theme.VetDual.NoActionBar" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.VetDual.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="Theme.VetDual.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+
+    <!-- Botón principal de la app -->
+    <style name="Widget.VetDual.Button" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/vet_primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingLeft">18dp</item>
+        <item name="android:paddingRight">18dp</item>
+    </style>
+
+</resources>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_principal">
+
+    <!-- PRINCIPAL VETERINARIO -->
+    <fragment
+        android:id="@+id/nav_principal"
+        android:name="es.studium.vetdual.FragmentPrincipalVeterinario"
+        android:label="Principal" />
+
+    <!-- PRINCIPAL CLIENTE -->
+    <fragment
+        android:id="@+id/nav_principal_cliente"
+        android:name="es.studium.vetdual.ui.cliente.FragmentPrincipalCliente"
+        android:label="Mis mascotas" />
+
+    <!-- CLIENTES DEL VETERINARIO -->
+    <fragment
+        android:id="@+id/nav_clientes"
+        android:name="es.studium.vetdual.ui.Veterinario.cliente.FragmentClientes"
+        android:label="Clientes" />
+
+    <fragment
+        android:id="@+id/nav_detalle_cliente"
+        android:name="es.studium.vetdual.ui.Veterinario.cliente.DetalleClienteFragment"
+        android:label="Detalle Cliente" />
+
+    <fragment
+        android:id="@+id/nav_nuevo_cliente"
+        android:name="es.studium.vetdual.ui.Veterinario.cliente.NuevoClienteFragment"
+        android:label="Nuevo Cliente" />
+
+    <fragment
+        android:id="@+id/nav_nuevo_animal"
+        android:name="es.studium.vetdual.ui.Veterinario.cliente.NuevoAnimalFragment"
+        android:label="Nueva Mascota" />
+
+    <!-- CONSULTAS DEL VETERINARIO -->
+    <fragment
+        android:id="@+id/nav_consultas"
+        android:name="es.studium.vetdual.ui.Veterinario.cliente.consulta.FragmentConsultas"
+        android:label="Consultas" />
+
+    <fragment
+        android:id="@+id/nav_detalle_consulta"
+        android:name="es.studium.vetdual.ui.Veterinario.cliente.consulta.DetalleConsultaFragment"
+        android:label="Detalle Consulta" />
+
+    <fragment
+        android:id="@+id/nav_vacunas_animal"
+        android:name="es.studium.vetdual.ui.Veterinario.cliente.consulta.VacunasAnimalFragment"
+        android:label="Vacunas" />
+
+    <fragment
+        android:id="@+id/nav_nueva_vacuna_animal"
+        android:name="es.studium.vetdual.ui.Veterinario.cliente.consulta.NuevaVacunaAnimalFragment"
+        android:label="Nueva Vacuna" />
+
+    <fragment
+        android:id="@+id/nav_modificar_vacuna_animal"
+        android:name="es.studium.vetdual.ui.Veterinario.cliente.consulta.ModificarVacunaAnimalFragment"
+        android:label="Modificar Vacuna" />
+
+    <!-- VACUNAS DEL VETERINARIO -->
+    <fragment
+        android:id="@+id/nav_vacunas"
+        android:name="es.studium.vetdual.ui.Veterinario.cliente.Vacunas.FragmentVacunas"
+        android:label="Vacunas" />
+
+    <fragment
+        android:id="@+id/nav_nueva_vacuna_catalogo"
+        android:name="es.studium.vetdual.ui.Veterinario.cliente.Vacunas.NuevaVacunaCatalogoFragment"
+        android:label="Nueva Vacuna" />
+
+    <fragment
+        android:id="@+id/nav_modificar_vacuna_catalogo"
+        android:name="es.studium.vetdual.ui.Veterinario.cliente.Vacunas.ModificarVacunaCatalogoFragment"
+        android:label="Modificar Vacuna" />
+    <fragment
+        android:id="@+id/nav_detalle_mascota_cliente"
+        android:name="es.studium.vetdual.ui.cliente.DetalleMascotaClienteFragment"
+        android:label="Detalle Mascota" />
+    <fragment
+        android:id="@+id/nav_nueva_consulta_cliente"
+        android:name="es.studium.vetdual.ui.cliente.NuevaConsultaClienteFragment"
+        android:label="Nueva Consulta" />
+    <fragment
+        android:id="@+id/nav_consultas_cliente"
+        android:name="es.studium.vetdual.ui.cliente.FragmentConsultasCliente"
+        android:label="Mis consultas" />
+    <fragment
+        android:id="@+id/nav_editar_cliente"
+        android:name="es.studium.vetdual.ui.Veterinario.cliente.EditarClienteFragment"
+        android:label="Editar Cliente" />
+    <fragment
+        android:id="@+id/nav_editar_animal"
+        android:name="es.studium.vetdual.ui.Veterinario.cliente.EditarAnimalFragment"
+        android:label="Editar Mascota" />
+    <fragment
+        android:id="@+id/nav_inicio_cliente"
+        android:name="es.studium.vetdual.ui.cliente.FragmentInicioCliente"
+        android:label="Inicio" />
+
+</navigation>

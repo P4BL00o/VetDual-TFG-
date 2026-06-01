@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vet_background"
+    android:padding="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvTituloDetalleConsulta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Título consulta"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/vet_text"
+            android:layout_marginBottom="18dp" />
+
+        <ImageView
+            android:id="@+id/imgDetalleConsultaAnimal"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="22dp"
+            android:background="@color/vet_border"
+            android:padding="10dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_paw" />
+
+        <TextView
+            android:id="@+id/tvAnimalDetalleConsulta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mascota: Luna"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="@color/vet_text"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvEdadDetalleConsulta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edad: 3 años"
+            android:textSize="16sp"
+            android:textColor="@color/vet_text_soft"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvRazaDetalleConsulta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Raza: Labrador"
+            android:textSize="16sp"
+            android:textColor="@color/vet_text_soft"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvClienteDetalleConsulta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cliente: Roberto"
+            android:textSize="16sp"
+            android:textColor="@color/vet_text_soft"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvEstadoDetalleConsulta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Estado: Pendiente"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/vet_primary"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvFechaDetalleConsulta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fecha: 25/05/2026 20:30"
+            android:textSize="16sp"
+            android:textColor="@color/vet_text_soft"
+            android:layout_marginBottom="22dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Descripción"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/vet_text"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvDescripcionDetalleConsulta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Descripción de la consulta"
+            android:textSize="16sp"
+            android:textColor="@color/vet_text"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="28dp" />
+
+        <Button
+            android:id="@+id/btnVacunasConsulta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ver vacunas"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnCompletarConsulta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Marcar como completada"
+            android:backgroundTint="@color/vet_primary"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+
+</ScrollView>

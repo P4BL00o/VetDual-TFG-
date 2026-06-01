@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vet_background"
+    android:padding="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvTituloDetalleMascotaCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Detalle mascota"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/vet_text"
+            android:layout_marginBottom="18dp" />
+
+        <ImageView
+            android:id="@+id/imgDetalleMascotaCliente"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="22dp"
+            android:background="@color/vet_border"
+            android:padding="10dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_paw" />
+
+        <TextView
+            android:id="@+id/tvNombreDetalleMascotaCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nombre mascota"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/vet_primary"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:id="@+id/tvRazaDetalleMascotaCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Raza: Labrador"
+            android:textSize="16sp"
+            android:textColor="@color/vet_text_soft"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvEdadDetalleMascotaCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edad: 3 años"
+            android:textSize="16sp"
+            android:textColor="@color/vet_text_soft"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnCrearConsultaCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Crear consulta"
+            android:backgroundTint="@color/vet_primary"
+            android:textColor="@color/white"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/tvTituloVacunasMascotaCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Vacunas"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/vet_text"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvSinVacunasMascotaCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Esta mascota todavía no tiene vacunas registradas."
+            android:textSize="16sp"
+            android:textColor="@color/vet_text_soft"
+            android:visibility="gone"
+            android:layout_marginBottom="12dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerVacunasMascotaCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false" />
+
+    </LinearLayout>
+
+</ScrollView>

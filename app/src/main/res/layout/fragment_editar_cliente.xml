@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vet_background"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvTituloEditarCliente"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Editar Cliente"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/vet_text"
+            android:layout_marginBottom="24dp" />
+
+        <ImageView
+            android:id="@+id/imgEditarCliente"
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:layout_gravity="center_horizontal"
+            android:background="@color/vet_border"
+            android:padding="18dp"
+            android:src="@drawable/ic_paw"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnCambiarFotoCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cambiar foto"
+            android:layout_marginBottom="22dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre"
+            android:textColor="@color/vet_text" />
+
+        <EditText
+            android:id="@+id/etEditarNombreCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre del cliente"
+            android:inputType="textPersonName"
+            android:padding="14dp"
+            android:layout_marginBottom="16dp"
+            android:background="@android:drawable/edit_text" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Contraseña"
+            android:textColor="@color/vet_text" />
+
+        <EditText
+            android:id="@+id/etEditarContrasenaCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contraseña del cliente"
+            android:inputType="textPassword"
+            android:padding="14dp"
+            android:layout_marginBottom="24dp"
+            android:background="@android:drawable/edit_text" />
+
+        <Button
+            android:id="@+id/btnGuardarEditarCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guardar cambios"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnCancelarEditarCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cancelar"
+            android:backgroundTint="@color/vet_danger"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+
+</ScrollView>

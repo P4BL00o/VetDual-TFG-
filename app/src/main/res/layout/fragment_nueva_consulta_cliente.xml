@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvTituloNuevaConsultaCliente"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Crear consulta"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/tvMascotaNuevaConsultaCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mascota: Luna"
+            android:textSize="17sp"
+            android:layout_marginBottom="22dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Título de la consulta" />
+
+        <EditText
+            android:id="@+id/etTituloConsultaCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ejemplo: Revisión general"
+            android:inputType="text"
+            android:layout_marginBottom="18dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Descripción" />
+
+        <EditText
+            android:id="@+id/etDescripcionConsultaCliente"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:gravity="top"
+            android:hint="Describe qué le ocurre a tu mascota..."
+            android:inputType="textMultiLine"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnEnviarConsultaCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enviar consulta" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_inicio_cliente"
+            android:icon="@drawable/ic_home"
+            android:title="Inicio" />
+
+        <item
+            android:id="@+id/nav_principal_cliente"
+            android:icon="@drawable/ic_mascotas"
+            android:title="Mis mascotas" />
+
+        <item
+            android:id="@+id/nav_consultas_cliente"
+            android:icon="@drawable/ic_consulta"
+            android:title="Mis consultas" />
+
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@drawable/ic_cerrar_sesion"
+            android:title="Cerrar sesión" />
+
+    </group>
+
+</menu>

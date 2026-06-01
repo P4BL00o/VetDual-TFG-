@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="32dp">
+
+    <ImageView
+        android:id="@+id/imgLogoSplash"
+        android:layout_width="130dp"
+        android:layout_height="130dp"
+        android:src="@mipmap/ic_vet"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:id="@+id/tvNombreAppSplash"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="VetDual"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:textColor="#2E2E2E"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tvSubtituloSplash"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gestión veterinaria"
+        android:textSize="16sp"
+        android:textColor="#666666"
+        android:layout_marginBottom="34dp" />
+
+    <FrameLayout
+        android:id="@+id/layoutBarraSplash"
+        android:layout_width="270dp"
+        android:layout_height="52dp"
+        android:layout_marginBottom="10dp">
+
+        <ImageView
+            android:id="@+id/imgIconoCargaSplash"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:src="@drawable/ic_paw"
+            android:layout_gravity="top|start" />
+
+        <ProgressBar
+            android:id="@+id/progressSplash"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="12dp"
+            android:max="100"
+            android:progress="0"
+            android:layout_gravity="bottom" />
+
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvPorcentajeSplash"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0%"
+        android:textSize="14sp"
+        android:textColor="#666666" />
+
+</LinearLayout>

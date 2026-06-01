@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="5dp"
+    app:cardBackgroundColor="@color/vet_card">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="14dp">
+
+        <ImageView
+            android:id="@+id/imgConsultaAnimal"
+            android:layout_width="82dp"
+            android:layout_height="82dp"
+            android:background="@color/vet_border"
+            android:padding="8dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_paw" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvTituloConsulta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Título consulta"
+                android:textColor="@color/vet_text"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvAnimalConsulta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mascota: Luna"
+                android:textColor="@color/vet_text_soft"
+                android:textSize="15sp"
+                android:layout_marginTop="5dp" />
+
+            <TextView
+                android:id="@+id/tvClienteConsulta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cliente: Roberto"
+                android:textColor="@color/vet_text_soft"
+                android:textSize="15sp"
+                android:layout_marginTop="3dp" />
+
+            <TextView
+                android:id="@+id/tvEstadoConsulta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Estado: Pendiente"
+                android:textColor="@color/vet_primary"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:layout_marginTop="3dp" />
+
+            <TextView
+                android:id="@+id/tvFechaConsulta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Fecha: 25/05/2026 19:30"
+                android:textColor="@color/vet_text_soft"
+                android:textSize="14sp"
+                android:layout_marginTop="3dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

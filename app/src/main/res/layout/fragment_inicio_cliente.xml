@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vet_background"
+    android:padding="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvSaludoCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hola cliente 👋"
+            android:textColor="@color/vet_text"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvDescripcionInicioCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Este es tu espacio personal dentro de VetDual. Aquí puedes revisar tus mascotas y el estado de tus consultas."
+            android:textColor="@color/vet_text_soft"
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="22dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_dashboard_card"
+            android:padding="18dp"
+            android:layout_marginBottom="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tus mascotas"
+                android:textColor="@color/vet_text"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvTotalMascotasCliente"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="42sp"
+                android:textStyle="bold"
+                android:textColor="@color/vet_primary" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="mascotas registradas"
+                android:textSize="15sp"
+                android:textColor="@color/vet_text_soft" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Estado de tus consultas"
+            android:textColor="@color/vet_text"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="115dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_dashboard_card"
+                android:padding="12dp">
+
+                <TextView
+                    android:id="@+id/tvTotalConsultasCliente"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/vet_primary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Consultas"
+                    android:textSize="15sp"
+                    android:textColor="@color/vet_text_soft" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="115dp"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_dashboard_card"
+                android:padding="12dp">
+
+                <TextView
+                    android:id="@+id/tvTotalPendientesCliente"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/vet_primary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Pendientes"
+                    android:textSize="15sp"
+                    android:textColor="@color/vet_text_soft" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Accesos rápidos"
+            android:textColor="@color/vet_text"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="14dp" />
+
+        <Button
+            android:id="@+id/btnVerMascotasInicioCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ver mis mascotas"
+            android:backgroundTint="@color/vet_primary"
+            android:textColor="@color/white"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnVerConsultasInicioCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ver mis consultas"
+            android:backgroundTint="@color/vet_primary"
+            android:textColor="@color/white"
+            android:layout_marginBottom="24dp" />
+
+
+    </LinearLayout>
+
+</ScrollView>

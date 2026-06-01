@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vet_background"
+    android:padding="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="18dp">
+
+            <TextView
+                android:id="@+id/tvTituloNuevoAnimal"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Mascota Nº 1"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:textColor="@color/vet_text" />
+
+            <TextView
+                android:id="@+id/btnCerrarAltaAnimal"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:gravity="center"
+                android:text="✕"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="@color/vet_danger" />
+
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/imgFotoNuevoAnimal"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="14dp"
+            android:background="@color/vet_border"
+            android:padding="10dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_paw" />
+
+        <Button
+            android:id="@+id/btnSeleccionarFotoAnimal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seleccionar foto"
+            android:layout_marginBottom="18dp" />
+
+        <EditText
+            android:id="@+id/etNombreAnimal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre de la mascota"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etRazaAnimal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Raza"
+            android:inputType="text"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etEdadAnimal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Edad"
+            android:inputType="number"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnCrearAnimal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Crear mascota"
+            android:backgroundTint="@color/vet_primary"
+            android:textColor="@color/white"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnCancelarNuevoAnimal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cancelar alta"
+            android:backgroundTint="@color/vet_danger"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+
+</ScrollView>

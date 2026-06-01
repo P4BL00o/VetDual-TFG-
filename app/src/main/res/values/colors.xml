@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Colores base antiguos -->
+    <color name="purple_200">#80CBC4</color>
+    <color name="purple_500">#2D7D8A</color>
+    <color name="purple_700">#1F5F69</color>
+    <color name="teal_200">#7ED6C1</color>
+    <color name="teal_700">#1F8A70</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Paleta VetDual -->
+    <color name="vet_primary">#2D7D8A</color>
+    <color name="vet_primary_dark">#1F5F69</color>
+    <color name="vet_secondary">#7ED6C1</color>
+    <color name="vet_background">#F4F8F9</color>
+    <color name="vet_card">#FFFFFF</color>
+    <color name="vet_text">#1F2933</color>
+    <color name="vet_text_soft">#667085</color>
+    <color name="vet_border">#DDE7EA</color>
+    <color name="vet_danger">#D9534F</color>
+
+</resources>

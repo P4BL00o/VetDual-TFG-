@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/vet_background"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvTituloDetalleCliente"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Detalle del cliente"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@color/vet_text"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tvNombreDetalleCliente"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nombre cliente"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/vet_primary"
+        android:layout_marginBottom="18dp" />
+
+    <TextView
+        android:id="@+id/tvTituloMascotasCliente"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mascotas"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/vet_text"
+        android:layout_marginBottom="12dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerAnimales"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnAnadirAnimal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Añadir mascota"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>
