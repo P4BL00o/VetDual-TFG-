@@ -37,17 +37,11 @@ public class FragmentConsultasCliente extends Fragment {
     private ArrayList<ConsultaCliente> listaConsultas;
     private ConsultaClienteAdapter adapter;
 
-    /*
-     * Si usas EMULADOR:
-     * http://10.0.2.2/TFG2/consultas.php?id_cliente=
-     *
-     * Si usas MÓVIL FÍSICO:
-     * http://TU_IP/TFG2/consultas.php?id_cliente=
-     */
+
     private static final String URL_CONSULTAS_CLIENTE = "http://10.0.2.2/TFG2/consultas.php?id_cliente=";
 
     public FragmentConsultasCliente() {
-        // Constructor vacío obligatorio
+
     }
 
     @Override

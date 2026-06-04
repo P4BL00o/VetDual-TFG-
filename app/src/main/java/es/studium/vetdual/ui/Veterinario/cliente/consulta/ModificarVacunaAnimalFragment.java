@@ -65,7 +65,7 @@ public class ModificarVacunaAnimalFragment extends Fragment {
     private static final String URL_VACUNAS_DISPONIBLES = "http://10.0.2.2/TFG2/vacunas.php?id_veterinario=";
 
     public ModificarVacunaAnimalFragment() {
-        // Constructor vacío obligatorio
+
     }
 
     @Override

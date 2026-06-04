@@ -195,21 +195,6 @@ public class DetalleMascotaClienteFragment extends Fragment {
 
                             JSONArray vacunas;
 
-                            /*
-                                Este código acepta dos formatos diferentes:
-
-                                1) Formato array:
-                                   [
-                                     {...},
-                                     {...}
-                                   ]
-
-                                2) Formato objeto:
-                                   {
-                                     "success": true,
-                                     "vacunas": [...]
-                                   }
-                            */
 
                             if (respuesta.startsWith("[")) {
 

@@ -39,7 +39,7 @@ public class NuevaVacunaCatalogoFragment extends Fragment {
     private static final String URL_CREAR_VACUNA = "http://10.0.2.2/TFG2/vacunas.php";
 
     public NuevaVacunaCatalogoFragment() {
-        // Constructor vacío obligatorio
+
     }
 
     @Override

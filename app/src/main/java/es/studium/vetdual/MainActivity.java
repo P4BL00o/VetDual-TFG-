@@ -4,6 +4,7 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.view.Menu;
 import android.view.MenuItem;
+import android.view.View;
 
 import com.google.android.material.navigation.NavigationView;
 
@@ -61,16 +62,13 @@ public class MainActivity extends AppCompatActivity {
         menu.clear();
 
         if (tipoUsuario.equals("cliente")) {
+
             navigationView.inflateMenu(R.menu.menu_cliente);
+
         } else {
+
             navigationView.inflateMenu(R.menu.menu_veterinario);
 
-            /*
-                Si tu menú veterinario se llama menu_veterinario.xml,
-                cambia la línea de arriba por:
-
-                navigationView.inflateMenu(R.menu.menu_veterinario);
-            */
         }
 
         final NavController navController = Navigation.findNavController(
@@ -108,8 +106,13 @@ public class MainActivity extends AppCompatActivity {
                                                      @NonNull NavDestination destination,
                                                      @Nullable Bundle arguments) {
 
-                        if (destination.getId() == R.id.nav_nuevo_cliente ||
-                                destination.getId() == R.id.nav_nuevo_animal) {
+                        int destino = destination.getId();
+
+                        /*
+                            SOLO en Nueva Mascota quitamos la flecha superior.
+                            En el resto de pantallas se mantiene normal.
+                        */
+                        if (destino == R.id.nav_nuevo_animal) {
 
                             drawer.setDrawerLockMode(DrawerLayout.LOCK_MODE_LOCKED_CLOSED);
 
@@ -124,13 +127,14 @@ public class MainActivity extends AppCompatActivity {
                             binding.appBarMain.toolbar.post(new Runnable() {
                                 @Override
                                 public void run() {
-                                    binding.appBarMain.toolbar.setNavigationIcon(null);
-                                    binding.appBarMain.toolbar.setNavigationOnClickListener(null);
 
                                     if (getSupportActionBar() != null) {
                                         getSupportActionBar().setDisplayHomeAsUpEnabled(false);
                                         getSupportActionBar().setHomeButtonEnabled(false);
                                     }
+
+                                    binding.appBarMain.toolbar.setNavigationIcon(null);
+                                    binding.appBarMain.toolbar.setNavigationOnClickListener(null);
                                 }
                             });
 
@@ -142,6 +146,16 @@ public class MainActivity extends AppCompatActivity {
                                     MainActivity.this,
                                     navController,
                                     mAppBarConfiguration
+                            );
+
+                            binding.appBarMain.toolbar.setNavigationOnClickListener(
+                                    new View.OnClickListener() {
+                                        @Override
+                                        public void onClick(View v) {
+
+                                            onSupportNavigateUp();
+                                        }
+                                    }
                             );
                         }
                     }
@@ -260,9 +274,9 @@ public class MainActivity extends AppCompatActivity {
 
         if (destinoActual != null) {
 
-            if (destinoActual.getId() == R.id.nav_nuevo_cliente ||
-                    destinoActual.getId() == R.id.nav_nuevo_animal) {
+            int destino = destinoActual.getId();
 
+            if (destino == R.id.nav_nuevo_animal) {
                 return true;
             }
         }

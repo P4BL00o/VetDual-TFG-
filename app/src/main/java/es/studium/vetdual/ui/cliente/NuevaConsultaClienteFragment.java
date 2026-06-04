@@ -42,17 +42,11 @@ public class NuevaConsultaClienteFragment extends Fragment {
     private int idVeterinario;
     private String nombreAnimal;
 
-    /*
-     * Si usas EMULADOR:
-     * http://10.0.2.2/TFG2/consultas.php
-     *
-     * Si usas MÓVIL FÍSICO:
-     * http://TU_IP/TFG2/consultas.php
-     */
+
     private static final String URL_CREAR_CONSULTA = "http://10.0.2.2/TFG2/consultas.php";
 
     public NuevaConsultaClienteFragment() {
-        // Constructor vacío obligatorio
+
     }
 
     @Override

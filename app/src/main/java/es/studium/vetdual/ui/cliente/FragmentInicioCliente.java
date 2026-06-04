@@ -1,5 +1,7 @@
 package es.studium.vetdual.ui.cliente;
 
+import android.content.Intent;
+import android.net.Uri;
 import android.os.Bundle;
 import android.util.Log;
 import android.view.LayoutInflater;
@@ -36,9 +38,13 @@ public class FragmentInicioCliente extends Fragment {
 
     private Button btnVerMascotasInicioCliente;
     private Button btnVerConsultasInicioCliente;
+    private Button btnLlamarVeterinario;
 
     private int idCliente = -1;
     private String nombreCliente = "";
+
+
+    private static final String TELEFONO_VETERINARIO = "+34600123456";
 
     private static final String URL_DASHBOARD_CLIENTE = "http://10.0.2.2/TFG2/dashboard_cliente.php?id_cliente=";
 
@@ -60,6 +66,7 @@ public class FragmentInicioCliente extends Fragment {
 
         btnVerMascotasInicioCliente = vista.findViewById(R.id.btnVerMascotasInicioCliente);
         btnVerConsultasInicioCliente = vista.findViewById(R.id.btnVerConsultasInicioCliente);
+        btnLlamarVeterinario = vista.findViewById(R.id.btnLlamarVeterinario);
 
         idCliente = requireActivity()
                 .getIntent()
@@ -105,6 +112,14 @@ public class FragmentInicioCliente extends Fragment {
             }
         });
 
+        btnLlamarVeterinario.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+
+                abrirLlamadaVeterinario();
+            }
+        });
+
         return vista;
     }
 
@@ -114,6 +129,25 @@ public class FragmentInicioCliente extends Fragment {
 
         if (idCliente != -1) {
             cargarDashboardCliente(idCliente);
+        }
+    }
+
+    private void abrirLlamadaVeterinario() {
+
+        Intent intent = new Intent(Intent.ACTION_DIAL);
+        intent.setData(Uri.parse("tel:" + TELEFONO_VETERINARIO));
+
+        try {
+
+            startActivity(intent);
+
+        } catch (Exception e) {
+
+            Toast.makeText(
+                    getContext(),
+                    "No se pudo abrir la aplicación de teléfono",
+                    Toast.LENGTH_SHORT
+            ).show();
         }
     }
 
